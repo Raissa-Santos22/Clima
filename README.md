@@ -1,1 +1,1 @@
-Finalizei os slides, porém o código está com alguns erros não identificados
+Projeto quase finalizado falta apenas conveter a temperautra para grau celcius
