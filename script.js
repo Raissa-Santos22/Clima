@@ -39,6 +39,6 @@ function showInfo(json){
     document.querySelector ('.titulo').innerHTML = `${json.name}, ${json.country}`
     document.querySelector('.tempInfo').innerHTML = `${json.temp}<span>ºC</span>`
     document.querySelector('.ventoInfo').innerHTML = `${json.windSpeed} <span>Km/h</span>`
-    document.querySelector('.temp img').setAttribute('src', `http://openweathermap.org/img/wn/${json.tempIcon}.10d@2x.png`)
+    document.querySelector('.temp img').setAttribute(`src`, `http://openweathermap.org/img/wn/10d@2x.png`)
     document.querySelector('.ventoPonto').style.transform = `rotate(${json.windAngle-90}deg)`
 }
