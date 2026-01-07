@@ -6,9 +6,8 @@ document.querySelector('.busca').addEventListener('submit', async (event) =>{
     if(input !== ""){
         showWarning("Carregando ...") 
 
-        let results = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=
-        ${ encodeURI(input)}&appid=9066d9394303a3245ed0ecc466186c25&units=metrics&lang=pt_br`) // variável que vai guardar os dados da API
-             let json = await results.json();
+       let results = await fetch( `https://api.openweathermap.org/data/2.5/weather?q=${encodeURI(input)}&appid=9066d9394303a3245ed0ecc466186c25&units=metric&lang=pt_br`) // variável que vai guardar os dados da API
+        let json = await results.json();
 
         if(json.cod ==200){
         showInfo({
@@ -39,6 +38,7 @@ function showInfo(json){
     document.querySelector ('.titulo').innerHTML = `${json.name}, ${json.country}`
     document.querySelector('.tempInfo').innerHTML = `${json.temp}<span>ºC</span>`
     document.querySelector('.ventoInfo').innerHTML = `${json.windSpeed} <span>Km/h</span>`
-    document.querySelector('.temp img').setAttribute(`src`, `http://openweathermap.org/img/wn/10d@2x.png`)
+    document.querySelector('.temp img').setAttribute('src',`https://openweathermap.org/img/wn/${json.tempIcon}@2x.png`
+  )
     document.querySelector('.ventoPonto').style.transform = `rotate(${json.windAngle-90}deg)`
 }
