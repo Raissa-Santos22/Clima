@@ -16,7 +16,8 @@ body {
 
 h1 {
     color: #FFF;
-    margin: 20px 0;
+    margin: 25px 0;
+    
 }
 
 .busca {
@@ -24,6 +25,7 @@ h1 {
     width: 300px;
 }
 .busca #searchInput {
+    text-align: center;
     flex: 1;
     padding: 10px;
     outline: none;
