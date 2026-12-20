@@ -10,14 +10,36 @@ O projeto exibe:
 
 ---
 
-## 🚀 Tecnologias Utilizadas
+## 🛠 Tecnologias e Ferramentas Utilizadas
 
-- **HTML5**
-- **CSS3**
-- **JavaScript 
-- **OpenWeather API**
-
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="50px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="50px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="50px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+**OpenWeather API**
+<br><br>
 ---
+
 ## ⚙️ Funcionalidades
 
 - 🔍 Busca de clima por nome da cidade  
